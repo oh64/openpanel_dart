@@ -12,6 +12,7 @@ resolution: workspace
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
   openpanel_dart_flutter: ^0.1.4
 
 dev_dependencies:

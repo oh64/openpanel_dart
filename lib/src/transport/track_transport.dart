@@ -105,7 +105,8 @@ class HttpTrackTransport implements TrackTransport {
       if (body is! Map) return null;
       final map = Map<String, dynamic>.from(body);
       return DeviceIdentity(
-        deviceId: _firstString(map, const <String>['deviceId', 'device_id', 'id']),
+        deviceId:
+            _firstString(map, const <String>['deviceId', 'device_id', 'id']),
         sessionId: _firstString(map, const <String>['sessionId', 'session_id']),
       );
     } on TimeoutException {

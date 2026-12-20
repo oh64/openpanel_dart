@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:openpanel_dart_flutter/openpanel_dart_flutter.dart';
 
 /// Example app for `openpanel_dart_flutter`.

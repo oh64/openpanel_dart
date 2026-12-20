@@ -1,6 +1,5 @@
 import 'package:openpanel_dart/src/transport/forbidden_headers.dart';
-import 'package:openpanel_dart/src/transport/forbidden_headers_web.dart'
-    as web;
+import 'package:openpanel_dart/src/transport/forbidden_headers_web.dart' as web;
 import 'package:test/test.dart';
 
 void main() {
@@ -32,12 +31,14 @@ void main() {
 
     test('the web set covers the headers used by the transport', () {
       expect(web.browserForbiddenHeaders, contains('origin'));
-      expect(web.browserForbiddenHeaders, containsAll(<String>[
-        'content-length',
-        'host',
-        'referer',
-        'user-agent',
-      ]));
+      expect(
+          web.browserForbiddenHeaders,
+          containsAll(<String>[
+            'content-length',
+            'host',
+            'referer',
+            'user-agent',
+          ]));
     });
   });
 }
