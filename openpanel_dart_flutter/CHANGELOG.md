@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+
+- Update deps
+
 ## 0.1.6
 
 - Headers verifications for the web version

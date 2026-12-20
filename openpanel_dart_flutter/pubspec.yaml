@@ -3,7 +3,7 @@ description: >-
   Flutter integration for openpanel_dart: screen tracking, referrer and
   lifecycle observers, plus shared_preferences and device_info backed
   storage/metadata.
-version: 0.1.6
+version: 0.1.7
 homepage: https://github.com/oh64/openpanel_dart
 topics:
   - analytics
